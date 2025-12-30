@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SiteUp | Criação de Sites Profissionais</title>
+
+<meta name="description" content="SiteUp cria sites simples, profissionais e acessíveis. Sites a partir de R$50 com pagamento via Pix.">
+<meta name="author" content="SiteUp">
+
+<style>
+:root {
+    --verde: #1f7a4d;
+    --verde-escuro: #145c39;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background:
+        linear-gradient(rgba(20,92,57,0.92), rgba(20,92,57,0.92)),
+        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size: cover;
+    background-attachment: fixed;
+    color: #2f3e34;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+    animation: fadeDown 1.2s ease;
+}
+
+header h1 {
+    font-size: 3.2em;
+}
+
+header p {
+    max-width: 800px;
+    margin: 25px auto;
+    font-size: 1.1em;
+}
+
+/* SEÇÕES */
+section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: var(--verde);
+}
+
+#planos {
+    color: white;
+}
+
+/* CAIXAS */
+.box {
+    background: rgba(255,255,255,0.97);
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    margin-bottom: 60px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.box:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+}
+
+/* PRODUTOS */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+.produto {
+    text-align: center;
+}
+
+/* PREÇO */
+.preco {
+    font-size: 2.8em;
+    color: var(--verde);
+    margin: 18px 0;
+}
+
+/* LISTA */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+ul li {
+    margin: 12px 0;
+}
+
+/* PIX */
+.pix {
+    background: #eef6f1;
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 25px;
+    transition: transform 0.4s ease;
+}
+
+.pix:hover {
+    transform: scale(1.03);
+}
+
+.pix img {
+    width: 190px;
+    margin: 15px 0;
+    transition: transform 0.4s ease;
+}
+
+.pix img:hover {
+    transform: rotate(-3deg) scale(1.08);
+}
+
+/* BOTÃO */
+.whatsapp {
+    background: linear-gradient(135deg, var(--verde), var(--verde-escuro));
+    color: white;
+    padding: 15px 26px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 18px;
+    font-weight: bold;
+    transition: all 0.35s ease;
+}
+
+.whatsapp:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+footer {
+    background: rgba(0,0,0,0.85);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SiteUp</h1>
+    <p>
+        Sites profissionais, modernos e acessíveis.<br>
+        Você paga pouco, recebe um site bonito e funcional.
+    </p>
+</header>
+
+<section>
+
+<div class="box">
+<h2>Como funciona</h2>
+<p>
+A <strong>SiteUp</strong> cria sites rápidos e responsivos para quem quer presença online
+sem burocracia.
+</p><br>
+<p>
+Após o pagamento via Pix, você envia pelo WhatsApp o estilo desejado, cores,
+textos e referências. Nós cuidamos do resto.
+</p>
+</div>
+
+<h2 id="planos">Planos disponíveis</h2>
+
+<div class="produtos">
+
+<div class="box produto">
+<h3>Site One Page</h3>
+<div class="preco">R$ 50,00</div>
+
+<ul>
+<li>Página única</li>
+<li>Design moderno</li>
+<li>Responsivo</li>
+<li>Entrega rápida</li>
+</ul>
+
+<div class="pix">
+<p><strong>Pagamento via Pix</strong></p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=PIX|luckais855@gmail.com|50">
+<p>Chave Pix: luckais855@gmail.com</p>
+
+<a class="whatsapp"
+href="https://wa.me/5518996631957?text=Olá!%20Já%20fiz%20o%20Pix%20do%20site%20de%20R$50."
+target="_blank">
+Enviar estilo pelo WhatsApp
+</a>
+</div>
+</div>
+
+<div class="box produto">
+<h3>Site com Serviços ou Produtos</h3>
+<div class="preco">R$ 80,00</div>
+
+<ul>
+<li>Página inicial</li>
+<li>Seção de serviços ou produtos</li>
+<li>Botão de contato</li>
+<li>Estrutura completa</li>
+</ul>
+
+<div class="pix">
+<p><strong>Pagamento via Pix</strong></p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=PIX|luckais855@gmail.com|80">
+<p>Chave Pix: luckais855@gmail.com</p>
+
+<a class="whatsapp"
+href="https://wa.me/5518996631957?text=Olá!%20Já%20fiz%20o%20Pix%20do%20site%20de%20R$80."
+target="_blank">
+Enviar detalhes pelo WhatsApp
+</a>
+</div>
+</div>
+
+</div>
+
+<div class="box">
+<h2>Contato e Suporte</h2>
+<a class="whatsapp"
+href="https://wa.me/5518996631957"
+target="_blank">
+Falar no WhatsApp
+</a>
+</div>
+
+<div class="box">
+<h2>Acessibilidade</h2>
+<ul>
+<li>Compatível com celular</li>
+<li>Boa leitura e contraste</li>
+<li>Navegação simples</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<p>© 2025 - SiteUp</p>
+<p>Criação de sites profissionais e acessíveis</p>
+</footer>
+
+</body>
+</html>
